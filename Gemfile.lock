@@ -157,12 +157,12 @@ GEM
       net-http (~> 0.5)
     globalid (1.4.0)
       activesupport (>= 6.1)
-    grape (4.1.0)
-      activesupport (>= 7.2)
+    grape (4.3.1)
+      activesupport (>= 8.0)
       dry-configurable (>= 1.0)
       dry-types (>= 1.1)
       mustermann (>= 4.0)
-      rack (>= 2.2.4)
+      rack (>= 3.1)
       zeitwerk (>= 2.6)
     grape-entity (1.1.0)
       activesupport (>= 3.0.0)
@@ -370,7 +370,7 @@ DEPENDENCIES
   dry-validation (~> 1.12)
   factory_bot_rails (~> 6.4)
   faraday (~> 2.17)
-  grape (~> 4.1)
+  grape (~> 4.3)
   grape-entity (~> 1.0)
   pg (~> 1.7)
   puma (>= 5.0)
@@ -428,7 +428,7 @@ CHECKSUMS
   faraday (2.17.0) sha256=03133b59bf91442cc161eca7300b5c923024d2f67100b651baf584ce3d6c081d
   faraday-net_http (3.5.0) sha256=2e7094c34e38754ee048cc3df47376f8657005d9375f8473bce1c3b526a22e36
   globalid (1.4.0) sha256=037f12fbf1d9d7a014d501c2d5c77356fd4ddd96d7a7991d6700bba96706f427
-  grape (4.1.0) sha256=6d10e21c441cb9985d1eb3967f7e43e729de3324f03186dc3a62248c2a753f85
+  grape (4.3.1) sha256=9ecf45b2f99874d66b5ec495feac017ca5645abe7dd09b2448b7f15481e3f3e1
   grape-entity (1.1.0) sha256=ab6a1004e57791834e8497d5e85a3c101b72144d8ca31462a26e6d0a380c3d89
   hashdiff (2.0.1) sha256=3c87c4ab7991b7481de66616081821f4785246c49bc3e40e7aed014e041cf55d
   i18n (1.15.2) sha256=00f9eb62412fe593b2a65a97daa75300d37abb8f7202ec748e94b6d46a9dd1b5
